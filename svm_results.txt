@@ -1,0 +1,16 @@
+==================================================
+SVM CLASSIFICATION RESULTS
+Recyclable Bottle Classification
+==================================================
+
+Dataset Statistics:
+  Total images: 901
+  Train: 630
+  Validation: 135
+  Test: 136
+
+Test Set Performance:
+  Accuracy:  0.7794
+  Precision: 0.8031
+  Recall:    0.7794
+  F1-Score:  0.7835
